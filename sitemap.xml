@@ -1,39 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://CopyleftCultivars.github.io/cc-website/initiatives.html</loc>
-    <lastmod>2026-11-19T05:00:24.078Z</lastmod>
+    <loc>https://CopyleftCultivars.github.io/cc-website/genomic-galaxy.html</loc>
+    <lastmod>2026-12-01T05:22:40.378Z</lastmod>
   </url>
   <url>
-    <loc>https://CopyleftCultivars.github.io/cc-website/about.html</loc>
-    <lastmod>2026-11-19T05:00:24.076Z</lastmod>
+    <loc>https://CopyleftCultivars.github.io/cc-website/initiatives.html</loc>
+    <lastmod>2026-12-01T05:22:40.379Z</lastmod>
+  </url>
+  <url>
+    <loc>https://CopyleftCultivars.github.io/cc-website/facts.html</loc>
+    <lastmod>2026-12-01T05:22:40.378Z</lastmod>
   </url>
   <url>
     <loc>https://CopyleftCultivars.github.io/cc-website/index.html</loc>
-    <lastmod>2026-11-19T05:00:24.078Z</lastmod>
-  </url>
-  <url>
-    <loc>https://CopyleftCultivars.github.io/cc-website/news.html</loc>
-    <lastmod>2026-11-19T05:00:24.078Z</lastmod>
-  </url>
-  <url>
-    <loc>https://CopyleftCultivars.github.io/cc-website/support.html</loc>
-    <lastmod>2026-11-19T05:00:24.078Z</lastmod>
+    <lastmod>2026-12-01T05:22:40.379Z</lastmod>
   </url>
   <url>
     <loc>https://CopyleftCultivars.github.io/cc-website/preservation.html</loc>
-    <lastmod>2026-11-19T05:00:24.078Z</lastmod>
+    <lastmod>2026-12-01T05:22:40.379Z</lastmod>
   </url>
   <url>
-    <loc>https://CopyleftCultivars.github.io/cc-website/events.html</loc>
-    <lastmod>2026-11-19T05:00:24.076Z</lastmod>
+    <loc>https://CopyleftCultivars.github.io/cc-website/about.html</loc>
+    <lastmod>2026-12-01T05:22:40.377Z</lastmod>
   </url>
   <url>
     <loc>https://CopyleftCultivars.github.io/cc-website/regenerative-relations-initiative.html</loc>
-    <lastmod>2026-11-19T05:00:24.078Z</lastmod>
+    <lastmod>2026-12-01T05:22:40.379Z</lastmod>
   </url>
   <url>
-    <loc>https://CopyleftCultivars.github.io/cc-website/genomic-galaxy.html</loc>
-    <lastmod>2026-11-19T05:00:24.076Z</lastmod>
+    <loc>https://CopyleftCultivars.github.io/cc-website/news.html</loc>
+    <lastmod>2026-12-01T05:22:40.379Z</lastmod>
+  </url>
+  <url>
+    <loc>https://CopyleftCultivars.github.io/cc-website/events.html</loc>
+    <lastmod>2026-12-01T05:22:40.378Z</lastmod>
+  </url>
+  <url>
+    <loc>https://CopyleftCultivars.github.io/cc-website/support.html</loc>
+    <lastmod>2026-12-01T05:22:40.380Z</lastmod>
   </url>
 </urlset>
