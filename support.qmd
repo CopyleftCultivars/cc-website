@@ -27,6 +27,9 @@ Small first tasks, each sized for an evening, are listed as "good first issue" o
 [Cultivars MCP on GitHub](https://github.com/CopyleftCultivars/cultivars-mcp/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 Each one says which file to change, how to test it, and what done looks like.
 
+Research projects that need no coding, like labelling satellite images of forest loss,
+are on the [Community Science](community-science.qmd) page, with a sign-up.
+
 For anything else, email us at
 [copyleftcultivars@gmail.com](mailto:copyleftcultivars@gmail.com) and tell us how you'd
 like to help.

@@ -30,6 +30,8 @@ website:
         href: regenerative-relations-initiative.qmd
       - text: "Genomic Galaxy"
         href: genomic-galaxy.qmd
+      - text: "Community Science"
+        href: community-science.qmd
       - text: "Support"
         menu:
           - text: "Donate"

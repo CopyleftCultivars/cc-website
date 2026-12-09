@@ -1,0 +1,34 @@
+---
+title: "Community Science"
+description: "Volunteer with Copyleft Cultivars research projects. No coding needed for most tasks."
+---
+
+Copyleft Cultivars runs research that anyone can help with, students and community members alike. Most tasks need no coding and fit in small blocks of time. Pick a project below and sign up at the bottom of the page.
+
+## Satellite forest monitoring (research pilot) {#forest-monitoring}
+
+We're building an open-source tool that checks satellite alerts of forest loss in the Amazon and turns the real ones into evidence that Indigenous communities and their lawyers can use. It reads public deforestation alerts, pulls before-and-after Sentinel-2 images of each site, and checks whether the forest is really gone. A named person reviews every case. It is a research prototype, and nothing has been filed with any authority.
+
+The detector needs people to check its work. Here is where you come in.
+
+1. **Label satellite images.** Compare 2020 and 2026 images of a site and mark it real clearing, false alarm or unsure. There are 90 sites in Brazil, Peru and Bolivia. Two people label each site without seeing each other's answers or the computer's guess, and those labels decide how the detector is tuned.
+2. **Review our community data rules.** Read our rules for who holds the keys, what never leaves a community, and what can be shown to whom, and tell us where they fall short on Indigenous data sovereignty.
+3. **Research community forest monitoring.** Summarise what forest guards and community monitors actually use, and what studies found worked.
+
+Labelling happens in a simple web page after a short walkthrough. Each site takes a few minutes. It can count as a class project, a capstone or volunteer hours.
+
+Everything volunteers see is public satellite data. No information from or about any community is used until that community has signed an agreement that says how, and volunteers never contact community members as part of this work.
+
+## Plant Disease Puzzle {#plant-disease-puzzle}
+
+A citizen-science game: line up DNA from plant pathogens in your browser. Anyone can play, no sign-up needed.
+
+[Play the Plant Disease Puzzle](https://copyleftcultivars.github.io/plant-disease-puzzle-play/){.btn .btn-outline-primary role="button" target="_blank" rel="noopener"}
+
+## Sign up {#sign-up}
+
+Email us with your name, which project you'd like to help with, and roughly how much time you have. If it's for a class, tell us the course and your instructor too. We'll send the walkthrough and your first sites.
+
+[Sign up by email](mailto:copyleftcultivars@gmail.com?subject=Community%20science%20volunteer&body=Name%3A%0AProject%3A%0ATime%20per%20week%3A%0ACourse%20and%20instructor%20(if%20any)%3A%0A){.btn .btn-primary role="button"}
+
+Questions? Write to [copyleftcultivars@gmail.com](mailto:copyleftcultivars@gmail.com).
