@@ -1,80 +1,24 @@
 [
   {
-    "objectID": "genomic-galaxy.html",
-    "href": "genomic-galaxy.html",
-    "title": "Genomic Galaxy",
+    "objectID": "facts.html",
+    "href": "facts.html",
+    "title": "Facts and numbers",
     "section": "",
-    "text": "We are thrilled to share that infrastructure for the Genomic Galaxy is under development. Copyleft Cultivars envisions the Genomic Galaxy as an open commons for newly bred plant varieties. Once launched, each variety submitted will be copylefted to prevent its lineage from being privatized."
+    "text": "Every number on this page is fetched from a public source when the site is built, and each one links to where it came from. If you’re writing about Copyleft Cultivars, copy figures from here rather than from older posts.\nDownloads count how many times files were fetched from Hugging Face. They are not a count of people, since one person can download the same files many times and automated systems download them too."
   },
   {
-    "objectID": "genomic-galaxy.html#open-varieties-for-changing-growing-conditions",
-    "href": "genomic-galaxy.html#open-varieties-for-changing-growing-conditions",
-    "title": "Genomic Galaxy",
+    "objectID": "facts.html#about-these-numbers",
+    "href": "facts.html#about-these-numbers",
+    "title": "Facts and numbers",
     "section": "",
-    "text": "We are thrilled to share that infrastructure for the Genomic Galaxy is under development. Copyleft Cultivars envisions the Genomic Galaxy as an open commons for newly bred plant varieties. Once launched, each variety submitted will be copylefted to prevent its lineage from being privatized."
+    "text": "Every number on this page is fetched from a public source when the site is built, and each one links to where it came from. If you’re writing about Copyleft Cultivars, copy figures from here rather than from older posts.\nDownloads count how many times files were fetched from Hugging Face. They are not a count of people, since one person can download the same files many times and automated systems download them too."
   },
   {
-    "objectID": "genomic-galaxy.html#why-are-we-building-a-genomic-galaxy",
-    "href": "genomic-galaxy.html#why-are-we-building-a-genomic-galaxy",
-    "title": "Genomic Galaxy",
-    "section": "Why are we building a Genomic Galaxy?",
-    "text": "Why are we building a Genomic Galaxy?\nAs growing seasons shift, land stewards and breeders around the world are developing plants that can tolerate heat, drought, flooding, salt, new pests, and rapidly changing ecological factors. Others are breeding plants that help heal damaged land by holding soil, fixing nitrogen, or drawing contaminants out of the ground. These varieties will serve some of the most critical environmental functions for the century to come.\nThe Genomic Galaxy is being built to keep these plants in relationship with the communities and biomes where their adaptability and resilience will play a critical role in supporting life on our beloved home, Earth."
-  },
-  {
-    "objectID": "genomic-galaxy.html#join-the-genomic-galaxy",
-    "href": "genomic-galaxy.html#join-the-genomic-galaxy",
-    "title": "Genomic Galaxy",
-    "section": "Join the Genomic Galaxy",
-    "text": "Join the Genomic Galaxy\nWe are building the infrastructure, data governance frameworks, and bioinformatics tools to honor those who contribute to the collective knowledge system. We invite you to join us!\n\nContact us\nFor general inquiries, email copyleftcultivars@gmail.com.\n\n\nBe an early contributor\nBreeders, seed savers, and restoration practitioners with a new or locally adapted variety can reach out now to be among the first contributors when the Genomic Galaxy opens. Sequence data submitted for Freedom Bag Tag cultivars will help form its foundation. Contact us to get involved."
-  },
-  {
-    "objectID": "initiatives.html",
-    "href": "initiatives.html",
-    "title": "The Regenerative Agriculture Assistant",
-    "section": "",
-    "text": "Good agriculture advice has long depended on where you live, what language you speak, and whether you can afford an agronomist. The Regenerative Agriculture Assistant (RAA) opens these knowledges to anyone with a cell phone or computer. You can ask the RAA about planting times, pest problems, seed saving, composting, or what to grow in poor soil. The RAA brings together contemporary agricultural science with ITECK, so traditional practices sit alongside modern techniques.\n\n\nBuilding organic matter, cover cropping, composting, and restoring soil.\n\n\n\nChoosing and growing crops as seasons, rainfall, and pests shift.\nThreatened plants survive when the people who grow them thrive. Every farmer who can keep a traditional variety healthy and productive is keeping that variety alive. By supporting growers directly, the Regenerative Agriculture Assistant strengthens the communities who hold the world’s plant genetic variety in their fields and gardens."
-  },
-  {
-    "objectID": "initiatives.html#regenerative-agriculture-assistant",
-    "href": "initiatives.html#regenerative-agriculture-assistant",
-    "title": "The Regenerative Agriculture Assistant",
-    "section": "",
-    "text": "Good agriculture advice has long depended on where you live, what language you speak, and whether you can afford an agronomist. The Regenerative Agriculture Assistant (RAA) opens these knowledges to anyone with a cell phone or computer. You can ask the RAA about planting times, pest problems, seed saving, composting, or what to grow in poor soil. The RAA brings together contemporary agricultural science with ITECK, so traditional practices sit alongside modern techniques.\n\n\nBuilding organic matter, cover cropping, composting, and restoring soil.\n\n\n\nChoosing and growing crops as seasons, rainfall, and pests shift.\nThreatened plants survive when the people who grow them thrive. Every farmer who can keep a traditional variety healthy and productive is keeping that variety alive. By supporting growers directly, the Regenerative Agriculture Assistant strengthens the communities who hold the world’s plant genetic variety in their fields and gardens."
-  },
-  {
-    "objectID": "initiatives.html#hugging-face",
-    "href": "initiatives.html#hugging-face",
-    "title": "The Regenerative Agriculture Assistant",
-    "section": "Hugging Face",
-    "text": "Hugging Face\nView our open-source collections, spaces, models, and datasets.\nHugging Face Hub"
-  },
-  {
-    "objectID": "events.html",
-    "href": "events.html",
-    "title": "Events",
-    "section": "",
-    "text": "We gather the community around copyleft, open-source plant genetics, and farmer freedom. Upcoming gatherings are listed first; below them is our archive of past events, where you can click through the timeline to read what happened."
-  },
-  {
-    "objectID": "events.html#upcoming-events",
-    "href": "events.html#upcoming-events",
-    "title": "Events",
-    "section": "Upcoming Events",
-    "text": "Upcoming Events\n\n\n\n\n\n\nNo events are scheduled right now. New events are announced on the News page and to our email list first — subscribe to hear about the next one."
-  },
-  {
-    "objectID": "events.html#past-events",
-    "href": "events.html#past-events",
-    "title": "Events",
-    "section": "Past Events",
-    "text": "Past Events\nClick any event in the timeline to read its details.\n\n\n\n\nJanuary 20, 2025 · 6–7 pm PST\n\n\nRegenerative Relations Initiative Informational Webinar\n\n\nLocation: Zoom (link sent upon registration)\n\n\nIndigenous Knowledge Systems have sustained biodiverse ecosystems for millennia through intentional stewardship and deep place-based ecological relationships. The Regenerative Relations Initiative recognizes that Indigenous leadership in food sovereignty, data sovereignty, and land stewardship offers proven pathways toward ecological resilience and cultural revitalization.\n\n\nThis session introduced the initiative and answered questions from communities interested in the inaugural cohort.\n\n\nRead the cohort announcement\n\n\n\n\nDecember 8, 2022 · 10:30 am PST\n\n\nFree the Seeds\n\n\nFormat: Digital ceremonial release event\n\n\nJoin us for this first-of-its-kind digital ceremonial release event!\n\n\nWe released the long-awaited Freedom Bag Tag, a unique and easy-to-use label you can put on new seed packs to legally copyleft-protect them as a public good and ensure all future users that your seeds have freedom of use.\n\n\nThe Freedom Bag Tag was created over the course of nearly two years, including a very lively public collaboration to create the text of this freedom-assuring Bag Tag. This was the first step in our mission to make copyleft and open-source protections available for the community at large and help us unite together as a community.\n\n\nLearn about the Freedom Bag Tag\n\n\n\n\n\nPast Events\n\n\n\n\n Jan 20, 2025 RRI Informational Webinar\n\n\n\n\n Dec 8, 2022 Free the Seeds"
-  },
-  {
-    "objectID": "events.html#subscribe-to-email-updates",
-    "href": "events.html#subscribe-to-email-updates",
-    "title": "Events",
-    "section": "Subscribe to Email Updates",
-    "text": "Subscribe to Email Updates\nBe the first to hear about upcoming events and new announcements.\nSubscribe"
+    "objectID": "facts.html#the-numbers",
+    "href": "facts.html#the-numbers",
+    "title": "Facts and numbers",
+    "section": "The numbers",
+    "text": "The numbers\n\n\n\nFact\nValue\nSource\n\n\n\n\nPublic models on Hugging Face\n15\nHugging Face\n\n\nPublic datasets on Hugging Face\n11\nHugging Face\n\n\nDownloads of those models and datasets, all time\n65,049\nHugging Face\n\n\nDownloads of those models and datasets, last 30 days\n36,510\nHugging Face\n\n\nMost-downloaded dataset, all time\nAgriculture-Agent-RL-Training-Data (49,392 downloads)\nHugging Face\n\n\nFollowers of the Hugging Face organization\n17\nHugging Face\n\n\nPublic repositories on GitHub\n12 (as of 25 Nov 2026, could not refresh)\nGitHub\n\n\nTools in Cultivars MCP\n35\nGitHub\n\n\nUnit tests in Cultivars MCP\n172\nGitHub\n\n\nCultivars MCP tests on the main branch, latest CI run\npassing (22 Nov 2026) (as of 25 Nov 2026, could not refresh)\nGitHub\n\n\nPublic databases Cultivars MCP works with\n10: Ensembl Plants, UniProt, Europe PMC, STRING-db, Medicinal Genomics Kannapedia, 1001 Genomes Project, 3K Rice Genomes Project, Plant Reactome, MaizeGDB, GRIN-Global\nGitHub\n\n\nCultivars MCP code, last updated\n22 Nov 2026 (as of 25 Nov 2026, could not refresh)\nGitHub\n\n\nAgriVision plant-health detector model, last updated\n9 Nov 2026\nHugging Face\n\n\nAgriVision demo Space, last updated\n9 Nov 2026\nHugging Face\n\n\nNatural farming model (Qwen3.5 2B, v5), last updated\n4 Nov 2026\nHugging Face\n\n\n\nLast updated 21 Dec 2026.\nA value marked “could not refresh” means its source didn’t answer during the last build, so the page shows the last number it did get."
   },
   {
     "objectID": "news.html",
@@ -89,6 +33,34 @@
     "title": "News",
     "section": "Announcements",
     "text": "Announcements\n\n\n\n\n\n\nNothing published yet. New announcements appear here first — subscribe to our email updates to hear about them."
+  },
+  {
+    "objectID": "community-science.html",
+    "href": "community-science.html",
+    "title": "Community Science",
+    "section": "",
+    "text": "Copyleft Cultivars runs research that anyone can help with, students and community members alike. Most tasks need no coding and fit in small blocks of time. Pick a project below and sign up at the bottom of the page."
+  },
+  {
+    "objectID": "community-science.html#forest-monitoring",
+    "href": "community-science.html#forest-monitoring",
+    "title": "Community Science",
+    "section": "Satellite forest monitoring (research pilot)",
+    "text": "Satellite forest monitoring (research pilot)\nWe’re building an open-source tool that checks satellite alerts of forest loss in the Amazon and turns the real ones into evidence that Indigenous communities and their lawyers can use. It reads public deforestation alerts, pulls before-and-after Sentinel-2 images of each site, and checks whether the forest is really gone. A named person reviews every case. It is a research prototype, and nothing has been filed with any authority.\nThe detector needs people to check its work. Here is where you come in.\n\nLabel satellite images. Compare 2020 and 2026 images of a site and mark it real clearing, false alarm or unsure. There are 90 sites in Brazil, Peru and Bolivia. Two people label each site without seeing each other’s answers or the computer’s guess, and those labels decide how the detector is tuned.\nReview our community data rules. Read our rules for who holds the keys, what never leaves a community, and what can be shown to whom, and tell us where they fall short on Indigenous data sovereignty.\nResearch community forest monitoring. Summarise what forest guards and community monitors actually use, and what studies found worked.\n\nLabelling happens in a simple web page after a short walkthrough. Each site takes a few minutes. It can count as a class project, a capstone or volunteer hours.\nEverything volunteers see is public satellite data. No information from or about any community is used until that community has signed an agreement that says how, and volunteers never contact community members as part of this work."
+  },
+  {
+    "objectID": "community-science.html#plant-disease-puzzle",
+    "href": "community-science.html#plant-disease-puzzle",
+    "title": "Community Science",
+    "section": "Plant Disease Puzzle",
+    "text": "Plant Disease Puzzle\nA citizen-science game: line up DNA from plant pathogens in your browser. Anyone can play, no sign-up needed.\nPlay the Plant Disease Puzzle"
+  },
+  {
+    "objectID": "community-science.html#sign-up",
+    "href": "community-science.html#sign-up",
+    "title": "Community Science",
+    "section": "Sign up",
+    "text": "Sign up\nFill in the short sign-up form: your name, which tasks you’d like, roughly how much time you have, and your course and instructor if it’s for a class. We’ll send the walkthrough and your first sites.\nSign up\nPrefer email? Write to copyleftcultivars@gmail.com."
   },
   {
     "objectID": "regenerative-relations-initiative.html",
@@ -161,6 +133,55 @@
     "text": "The Commons\n\nA community commons for vulnerable plants\nHere, “vulnerable” describes wild and cultivated plants whose survival, diversity, or continued care by communities is at risk. These risks can include habitat loss, changing growing conditions, and barriers to saving, sharing, or stewarding seeds and plant knowledge. We use the term broadly, rather than as a formal conservation-status category.\nWe are building a commons where plants and community knowledges meet to co-create a more resilient future. Whether you come from a background in farming, gardening, academia, conservation, ecological restoration, plant breeding, or land stewardship, you are welcome here.\n\n\nSoil Health & Remediation\nHealthy plants need living soil. Our tools and partnerships share practices and knowledges for rebuilding and restoring degraded ground or eroded land.\n\n\nPlant Genomics for Ecological Resilience\nBecause claims of ownership can sever people’s ability to stay in relationship with knowledge and with plant relatives, our open-source tools are designed to strengthen those relationships and keep them intact."
   },
   {
+    "objectID": "initiatives.html",
+    "href": "initiatives.html",
+    "title": "The Regenerative Agriculture Assistant",
+    "section": "",
+    "text": "Good agriculture advice has long depended on where you live, what language you speak, and whether you can afford an agronomist. The Regenerative Agriculture Assistant (RAA) opens these knowledges to anyone with a cell phone or computer. You can ask the RAA about planting times, pest problems, seed saving, composting, or what to grow in poor soil. The RAA brings together contemporary agricultural science with ITECK, so traditional practices sit alongside modern techniques.\n\n\nBuilding organic matter, cover cropping, composting, and restoring soil.\n\n\n\nChoosing and growing crops as seasons, rainfall, and pests shift.\nThreatened plants survive when the people who grow them thrive. Every farmer who can keep a traditional variety healthy and productive is keeping that variety alive. By supporting growers directly, the Regenerative Agriculture Assistant strengthens the communities who hold the world’s plant genetic variety in their fields and gardens."
+  },
+  {
+    "objectID": "initiatives.html#regenerative-agriculture-assistant",
+    "href": "initiatives.html#regenerative-agriculture-assistant",
+    "title": "The Regenerative Agriculture Assistant",
+    "section": "",
+    "text": "Good agriculture advice has long depended on where you live, what language you speak, and whether you can afford an agronomist. The Regenerative Agriculture Assistant (RAA) opens these knowledges to anyone with a cell phone or computer. You can ask the RAA about planting times, pest problems, seed saving, composting, or what to grow in poor soil. The RAA brings together contemporary agricultural science with ITECK, so traditional practices sit alongside modern techniques.\n\n\nBuilding organic matter, cover cropping, composting, and restoring soil.\n\n\n\nChoosing and growing crops as seasons, rainfall, and pests shift.\nThreatened plants survive when the people who grow them thrive. Every farmer who can keep a traditional variety healthy and productive is keeping that variety alive. By supporting growers directly, the Regenerative Agriculture Assistant strengthens the communities who hold the world’s plant genetic variety in their fields and gardens."
+  },
+  {
+    "objectID": "initiatives.html#hugging-face",
+    "href": "initiatives.html#hugging-face",
+    "title": "The Regenerative Agriculture Assistant",
+    "section": "Hugging Face",
+    "text": "Hugging Face\nView our open-source collections, spaces, models, and datasets.\nHugging Face Hub"
+  },
+  {
+    "objectID": "events.html",
+    "href": "events.html",
+    "title": "Events",
+    "section": "",
+    "text": "We gather the community around copyleft, open-source plant genetics, and farmer freedom. Upcoming gatherings are listed first; below them is our archive of past events, where you can click through the timeline to read what happened."
+  },
+  {
+    "objectID": "events.html#upcoming-events",
+    "href": "events.html#upcoming-events",
+    "title": "Events",
+    "section": "Upcoming Events",
+    "text": "Upcoming Events\n\n\n\n\n\n\nNo events are scheduled right now. New events are announced on the News page and to our email list first — subscribe to hear about the next one."
+  },
+  {
+    "objectID": "events.html#past-events",
+    "href": "events.html#past-events",
+    "title": "Events",
+    "section": "Past Events",
+    "text": "Past Events\nClick any event in the timeline to read its details.\n\n\n\n\nJanuary 20, 2025 · 6–7 pm PST\n\n\nRegenerative Relations Initiative Informational Webinar\n\n\nLocation: Zoom (link sent upon registration)\n\n\nIndigenous Knowledge Systems have sustained biodiverse ecosystems for millennia through intentional stewardship and deep place-based ecological relationships. The Regenerative Relations Initiative recognizes that Indigenous leadership in food sovereignty, data sovereignty, and land stewardship offers proven pathways toward ecological resilience and cultural revitalization.\n\n\nThis session introduced the initiative and answered questions from communities interested in the inaugural cohort.\n\n\nRead the cohort announcement\n\n\n\n\nDecember 8, 2022 · 10:30 am PST\n\n\nFree the Seeds\n\n\nFormat: Digital ceremonial release event\n\n\nJoin us for this first-of-its-kind digital ceremonial release event!\n\n\nWe released the long-awaited Freedom Bag Tag, a unique and easy-to-use label you can put on new seed packs to legally copyleft-protect them as a public good and ensure all future users that your seeds have freedom of use.\n\n\nThe Freedom Bag Tag was created over the course of nearly two years, including a very lively public collaboration to create the text of this freedom-assuring Bag Tag. This was the first step in our mission to make copyleft and open-source protections available for the community at large and help us unite together as a community.\n\n\nLearn about the Freedom Bag Tag\n\n\n\n\n\nPast Events\n\n\n\n\n Jan 20, 2025 RRI Informational Webinar\n\n\n\n\n Dec 8, 2022 Free the Seeds"
+  },
+  {
+    "objectID": "events.html#subscribe-to-email-updates",
+    "href": "events.html#subscribe-to-email-updates",
+    "title": "Events",
+    "section": "Subscribe to Email Updates",
+    "text": "Subscribe to Email Updates\nBe the first to hear about upcoming events and new announcements.\nSubscribe"
+  },
+  {
     "objectID": "preservation.html",
     "href": "preservation.html",
     "title": "Freedom Bag Tag",
@@ -180,6 +201,55 @@
     "title": "Freedom Bag Tag",
     "section": "Disclaimer",
     "text": "Disclaimer\n\n\n\n\n\n\nThis page is a summary for informational purposes and does not constitute legal advice. The person who prepared it is not a lawyer. Please consult a legal professional before making any binding decisions.\n\n\n\n\nExcept where otherwise noted, all works and content on this site are licensed under CC-BY-NC-SA 4.0 + Copyleft Cultivars commercial rights and responsibilities."
+  },
+  {
+    "objectID": "genomic-galaxy.html",
+    "href": "genomic-galaxy.html",
+    "title": "Genomic Galaxy",
+    "section": "",
+    "text": "We are thrilled to share that infrastructure for the Genomic Galaxy is under development. Copyleft Cultivars envisions the Genomic Galaxy as an open commons for newly bred plant varieties. Once launched, each variety submitted will be copylefted to prevent its lineage from being privatized."
+  },
+  {
+    "objectID": "genomic-galaxy.html#open-varieties-for-changing-growing-conditions",
+    "href": "genomic-galaxy.html#open-varieties-for-changing-growing-conditions",
+    "title": "Genomic Galaxy",
+    "section": "",
+    "text": "We are thrilled to share that infrastructure for the Genomic Galaxy is under development. Copyleft Cultivars envisions the Genomic Galaxy as an open commons for newly bred plant varieties. Once launched, each variety submitted will be copylefted to prevent its lineage from being privatized."
+  },
+  {
+    "objectID": "genomic-galaxy.html#why-are-we-building-a-genomic-galaxy",
+    "href": "genomic-galaxy.html#why-are-we-building-a-genomic-galaxy",
+    "title": "Genomic Galaxy",
+    "section": "Why are we building a Genomic Galaxy?",
+    "text": "Why are we building a Genomic Galaxy?\nAs growing seasons shift, land stewards and breeders around the world are developing plants that can tolerate heat, drought, flooding, salt, new pests, and rapidly changing ecological factors. Others are breeding plants that help heal damaged land by holding soil, fixing nitrogen, or drawing contaminants out of the ground. These varieties will serve some of the most critical environmental functions for the century to come.\nThe Genomic Galaxy is being built to keep these plants in relationship with the communities and biomes where their adaptability and resilience will play a critical role in supporting life on our beloved home, Earth."
+  },
+  {
+    "objectID": "genomic-galaxy.html#join-the-genomic-galaxy",
+    "href": "genomic-galaxy.html#join-the-genomic-galaxy",
+    "title": "Genomic Galaxy",
+    "section": "Join the Genomic Galaxy",
+    "text": "Join the Genomic Galaxy\nWe are building the infrastructure, data governance frameworks, and bioinformatics tools to honor those who contribute to the collective knowledge system. We invite you to join us!\n\nContact us\nFor general inquiries, email copyleftcultivars@gmail.com.\n\n\nBe an early contributor\nBreeders, seed savers, and restoration practitioners with a new or locally adapted variety can reach out now to be among the first contributors when the Genomic Galaxy opens. Sequence data submitted for Freedom Bag Tag cultivars will help form its foundation. Contact us to get involved."
+  },
+  {
+    "objectID": "support.html",
+    "href": "support.html",
+    "title": "Support",
+    "section": "",
+    "text": "Your financial contribution is what makes this possible.\nTo date, we are 100% crowdfunded, and we rely on YOU and generous people like you to make this project work. We very much appreciate the help because we are a small (and dedicated) of-the-community-for-the-community collaboration, and we depend on community support to achieve our mission.\nTo donate to Copyleft Cultivars, please email us at copyleftcultivars@gmail.com."
+  },
+  {
+    "objectID": "support.html#donate",
+    "href": "support.html#donate",
+    "title": "Support",
+    "section": "",
+    "text": "Your financial contribution is what makes this possible.\nTo date, we are 100% crowdfunded, and we rely on YOU and generous people like you to make this project work. We very much appreciate the help because we are a small (and dedicated) of-the-community-for-the-community collaboration, and we depend on community support to achieve our mission.\nTo donate to Copyleft Cultivars, please email us at copyleftcultivars@gmail.com."
+  },
+  {
+    "objectID": "support.html#volunteer",
+    "href": "support.html#volunteer",
+    "title": "Support",
+    "section": "Volunteer",
+    "text": "Volunteer\nJoin our community collaboration.\nWe need people who write code, people who can check plant and trait data against published sources, people who translate between English and Spanish, and growers who keep field notes. We are also seeking genomics experts, lawyers, and nonprofit professionals.\nSmall first tasks, each sized for an evening, are listed as “good first issue” on Cultivars MCP on GitHub. Each one says which file to change, how to test it, and what done looks like.\nResearch projects that need no coding, like labelling satellite images of forest loss, are on the Community Science page, with a sign-up.\nFor anything else, email us at copyleftcultivars@gmail.com and tell us how you’d like to help."
   },
   {
     "objectID": "index.html",
@@ -208,75 +278,5 @@
     "title": "Copyleft Cultivars",
     "section": "Grow the commons with us",
     "text": "Grow the commons with us\nMonthly supporters keep our tools free for land stewards, farmers, conservationists, researchers, and plant lovers worldwide.\nPatreon"
-  },
-  {
-    "objectID": "facts.html",
-    "href": "facts.html",
-    "title": "Facts and numbers",
-    "section": "",
-    "text": "Every number on this page is fetched from a public source when the site is built, and each one links to where it came from. If you’re writing about Copyleft Cultivars, copy figures from here rather than from older posts.\nDownloads count how many times files were fetched from Hugging Face. They are not a count of people, since one person can download the same files many times and automated systems download them too."
-  },
-  {
-    "objectID": "facts.html#about-these-numbers",
-    "href": "facts.html#about-these-numbers",
-    "title": "Facts and numbers",
-    "section": "",
-    "text": "Every number on this page is fetched from a public source when the site is built, and each one links to where it came from. If you’re writing about Copyleft Cultivars, copy figures from here rather than from older posts.\nDownloads count how many times files were fetched from Hugging Face. They are not a count of people, since one person can download the same files many times and automated systems download them too."
-  },
-  {
-    "objectID": "facts.html#the-numbers",
-    "href": "facts.html#the-numbers",
-    "title": "Facts and numbers",
-    "section": "The numbers",
-    "text": "The numbers\n\n\n\nFact\nValue\nSource\n\n\n\n\nPublic models on Hugging Face\n15\nHugging Face\n\n\nPublic datasets on Hugging Face\n11\nHugging Face\n\n\nDownloads of those models and datasets, all time\n48,645\nHugging Face\n\n\nDownloads of those models and datasets, last 30 days\n20,600\nHugging Face\n\n\nMost-downloaded dataset, all time\nAgriculture-Agent-RL-Training-Data (33,329 downloads)\nHugging Face\n\n\nFollowers of the Hugging Face organization\n17\nHugging Face\n\n\nPublic repositories on GitHub\n13\nGitHub\n\n\nTools in Cultivars MCP\n35\nGitHub\n\n\nUnit tests in Cultivars MCP\n172\nGitHub\n\n\nCultivars MCP tests on the main branch, latest CI run\npassing (22 Nov 2026)\nGitHub\n\n\nPublic databases Cultivars MCP works with\n10: Ensembl Plants, UniProt, Europe PMC, STRING-db, Medicinal Genomics Kannapedia, 1001 Genomes Project, 3K Rice Genomes Project, Plant Reactome, MaizeGDB, GRIN-Global\nGitHub\n\n\nCultivars MCP code, last updated\n25 Nov 2026\nGitHub\n\n\nAgriVision plant-health detector model, last updated\n9 Nov 2026\nHugging Face\n\n\nAgriVision demo Space, last updated\n9 Nov 2026\nHugging Face\n\n\nNatural farming model (Qwen3.5 2B, v5), last updated\n4 Nov 2026\nHugging Face\n\n\n\nLast updated 15 Dec 2026.\nA value marked “could not refresh” means its source didn’t answer during the last build, so the page shows the last number it did get."
-  },
-  {
-    "objectID": "community-science.html",
-    "href": "community-science.html",
-    "title": "Community Science",
-    "section": "",
-    "text": "Copyleft Cultivars runs research that anyone can help with, students and community members alike. Most tasks need no coding and fit in small blocks of time. Pick a project below and sign up at the bottom of the page."
-  },
-  {
-    "objectID": "community-science.html#forest-monitoring",
-    "href": "community-science.html#forest-monitoring",
-    "title": "Community Science",
-    "section": "Satellite forest monitoring (research pilot)",
-    "text": "Satellite forest monitoring (research pilot)\nWe’re building an open-source tool that checks satellite alerts of forest loss in the Amazon and turns the real ones into evidence that Indigenous communities and their lawyers can use. It reads public deforestation alerts, pulls before-and-after Sentinel-2 images of each site, and checks whether the forest is really gone. A named person reviews every case. It is a research prototype, and nothing has been filed with any authority.\nThe detector needs people to check its work. Here is where you come in.\n\nLabel satellite images. Compare 2020 and 2026 images of a site and mark it real clearing, false alarm or unsure. There are 90 sites in Brazil, Peru and Bolivia. Two people label each site without seeing each other’s answers or the computer’s guess, and those labels decide how the detector is tuned.\nReview our community data rules. Read our rules for who holds the keys, what never leaves a community, and what can be shown to whom, and tell us where they fall short on Indigenous data sovereignty.\nResearch community forest monitoring. Summarise what forest guards and community monitors actually use, and what studies found worked.\n\nLabelling happens in a simple web page after a short walkthrough. Each site takes a few minutes. It can count as a class project, a capstone or volunteer hours.\nEverything volunteers see is public satellite data. No information from or about any community is used until that community has signed an agreement that says how, and volunteers never contact community members as part of this work."
-  },
-  {
-    "objectID": "community-science.html#plant-disease-puzzle",
-    "href": "community-science.html#plant-disease-puzzle",
-    "title": "Community Science",
-    "section": "Plant Disease Puzzle",
-    "text": "Plant Disease Puzzle\nA citizen-science game: line up DNA from plant pathogens in your browser. Anyone can play, no sign-up needed.\nPlay the Plant Disease Puzzle"
-  },
-  {
-    "objectID": "community-science.html#sign-up",
-    "href": "community-science.html#sign-up",
-    "title": "Community Science",
-    "section": "Sign up",
-    "text": "Sign up\nFill in the short sign-up form: your name, which tasks you’d like, roughly how much time you have, and your course and instructor if it’s for a class. We’ll send the walkthrough and your first sites.\nSign up\nPrefer email? Write to copyleftcultivars@gmail.com."
-  },
-  {
-    "objectID": "support.html",
-    "href": "support.html",
-    "title": "Support",
-    "section": "",
-    "text": "Your financial contribution is what makes this possible.\nTo date, we are 100% crowdfunded, and we rely on YOU and generous people like you to make this project work. We very much appreciate the help because we are a small (and dedicated) of-the-community-for-the-community collaboration, and we depend on community support to achieve our mission.\nTo donate to Copyleft Cultivars, please email us at copyleftcultivars@gmail.com."
-  },
-  {
-    "objectID": "support.html#donate",
-    "href": "support.html#donate",
-    "title": "Support",
-    "section": "",
-    "text": "Your financial contribution is what makes this possible.\nTo date, we are 100% crowdfunded, and we rely on YOU and generous people like you to make this project work. We very much appreciate the help because we are a small (and dedicated) of-the-community-for-the-community collaboration, and we depend on community support to achieve our mission.\nTo donate to Copyleft Cultivars, please email us at copyleftcultivars@gmail.com."
-  },
-  {
-    "objectID": "support.html#volunteer",
-    "href": "support.html#volunteer",
-    "title": "Support",
-    "section": "Volunteer",
-    "text": "Volunteer\nJoin our community collaboration.\nWe need people who write code, people who can check plant and trait data against published sources, people who translate between English and Spanish, and growers who keep field notes. We are also seeking genomics experts, lawyers, and nonprofit professionals.\nSmall first tasks, each sized for an evening, are listed as “good first issue” on Cultivars MCP on GitHub. Each one says which file to change, how to test it, and what done looks like.\nResearch projects that need no coding, like labelling satellite images of forest loss, are on the Community Science page, with a sign-up.\nFor anything else, email us at copyleftcultivars@gmail.com and tell us how you’d like to help."
   }
 ]
